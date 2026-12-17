@@ -36,29 +36,7 @@ You can now hit **Play** in Steam as normal and inject UEVR.
 
 ![Default VR Controls](images/controls.png)
 
-### Movement & Menus
-| Action | Default Control |
-| :--- | :--- |
-| **Move** | Left Stick |
-| **Sprint** *(toggle)* | **Left Stick Click** |
-| **Crouch** *(toggle)* | **Right Stick Click** |
-| **Slow Walk** | Hold **Left Trigger** *(while left hand holds gun)* |
-| **Jump** | **A** |
-| **Turn** | Physical turning |
-| **Pause Menu** | Hold **Y** (0.75s) |
-| **Menu Navigation** | Point either controller & pull **Trigger** to click, **Stick** to scroll |
-
-### Combat & Weapons
-| Action | Default Control |
-| :--- | :--- |
-| **Fire / Throw / Plant C4** | **Right Trigger** |
-| **Hold Gun / Foregrip** | **Right Grip** / **Left Grip** |
-| **Speed-Eject Mag** | **B** *(left hand off gun)* |
-| **Toggle Light & Laser** | **B** *(while left hand holds gun)* |
-| **Grab Mag / Rack Handle / Load Shell** | **Left Trigger** *(at mag, belt, or handle)* |
-| **Cycle Optic / Flip Magnifier** | Tap **Left Trigger** on optic |
-| **Switch Fire Mode** | Tap **X** |
-| **Attachment & NVG Interactions** | Hold **X + Left Trigger** *(at head or weapon attachment)* |
+![Controls Reference](images/controls-reference.png)
 
 ---
 
