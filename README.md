@@ -53,8 +53,8 @@ You can now hit **Play** in Steam as normal and inject UEVR.
 | :--- | :--- |
 | **Fire / Throw / Plant C4** | **Right Trigger** |
 | **Hold Gun / Foregrip** | **Right Grip** / **Left Grip** |
-| **Speed-Eject Mag** | **B** |
-| **Toggle Light & Laser** | **B** |
+| **Speed-Eject Mag** | **B** *(left hand off gun)* |
+| **Toggle Light & Laser** | **B** *(while left hand holds gun)* |
 | **Grab Mag / Rack Handle / Load Shell** | **Left Trigger** *(at mag, belt, or handle)* |
 | **Cycle Optic / Flip Magnifier** | Tap **Left Trigger** on optic |
 | **Switch Fire Mode** | Tap **X** |
@@ -86,7 +86,7 @@ Empty magazines and un-racked charging handles pulse with a subtle **amber highl
 * **Pump Shotguns:** Hold with both hands and **pull/push the forend** along the barrel to pump. Grab shells from your **waist belt** with **Left Trigger** and push them into the loading port.
 
 ### Optics, Attachments & Throwables
-* **Dual-Mode Optics & Magnifiers:** Tap **Left Trigger** on the optic. You can also hold **X + Left Trigger** on an optic to **slide it along the rail**, **swing a magnifier**, or **twist a variable scope's zoom ring**.
+* **Dual-Mode Optics & Magnifiers:** Tap **Left Trigger** on the optic. You can also hold **X + Left Trigger** on an optic to **slide it along the rail**, on a magnifier to **swing it up or down**, or on a variable scope to **twist its zoom ring**.
 * **Grenades (Overhand vs. Underhand):** Hold **Right Trigger** to pull the pin and see the trajectory arc. **Palm up** = underhand lob; **palm down/side** = overhand throw. Release to throw.
 * **C4 / IEDs:** Aim at a surface until the plant ring appears, then hold **Right Trigger** to plant.
 
@@ -110,6 +110,21 @@ Open **VR SETTINGS** in-game to dial in your comfort and performance:
 * **Two-Handed Aiming** *(WEAPONS)* — Off by default; enable **Follow Hands** or **Hold Grab Angle** with aim stabilization for two-handed rifle control.
 * **Upscaling** *(GRAPHICS)* — Built-in **NVIDIA DLSS** (RTX) and **AMD FSR 3.1 / 4** (all GPUs). Requires UEVR's *Native Stereo Fix* to be **off**.
 * **Scope Performance** *(WEAPONS → SCOPES)* — If magnified scopes dip your framerate, turn off **Scope Shadows** or set **Scope Update Rate** to **Half**.
+
+---
+
+## Hosting a Multiplayer Server (VR Companion)
+
+If you want to host a non-EAC server to play with others, install the server-side **[VR Companion](https://mod.io/g/insurgencysandstorm/m/vr-companion)** mutator from mod.io (ID `6567497`). It is **server-only**—clients don't need to download anything.
+
+**What it solves for VR players on a server:**
+
+* **Manual Reload Sync** — Lets you fire as soon as you finish a physical reload instead of waiting out the full server-side reload timer.
+* **Immediate Weapon Swaps** — Removes server-side holster and draw delays so weapons grabbed from your body rig are ready to fire right away.
+* **Smooth Roomscale Movement** — Accepts physical roomscale steps without server position corrections or rubber-banding.
+* **Synced Chamber Racking** — Ejects and chambers rounds on the server when you rack the slide or charging handle in VR so ammo counts stay accurate.
+
+See the [VR Companion mod.io page](https://mod.io/g/insurgencysandstorm/m/vr-companion) for details and to subscribe (`-Mods` and `-mutators=VRCompanion`).
 
 ---
 
